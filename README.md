@@ -14,9 +14,16 @@
 
 ## 效果预览
 
-| 原图 | 生成卡片 |
-|------|----------|
-| ![原图](examples/input.JPG) | ![卡片](examples/out.png) |
+<table>
+  <tr>
+    <td align="center"><b>原图</b></td>
+    <td align="center"><b>生成卡片</b></td>
+  </tr>
+  <tr>
+    <td><img src="examples/input.JPG" width="400"></td>
+    <td><img src="examples/out.png" width="400"></td>
+  </tr>
+</table>
 
 ## 安装
 
@@ -105,24 +112,6 @@ npm run build
 | 编译层 | wasm-pack + wasm-bindgen | Rust → WebAssembly |
 | 渲染层 | TypeScript + Canvas API | 卡片视觉渲染 |
 | 品牌库 | SVG Logo (20+) | 相机品牌识别与展示 |
-
-## 发布到 npm
-
-```bash
-# 1. 确保已构建
-npm run build
-
-# 2. 登录 npm (首次需要)
-npm login
-
-# 3. 发布
-npm publish
-
-# 如果是 scope 包 (如 @yourname/watermark-card)，需要加 --access public
-# npm publish --access public
-```
-
-发布前确保 `package.json` 中 `name` 字段是你要发布的包名，且 `files` 字段包含 `dist` 和 `pkg` 目录。
 
 ## License
 
