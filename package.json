@@ -1,0 +1,24 @@
+{
+  "name": "watermark-card",
+  "version": "0.1.0",
+  "description": "WASM-powered EXIF card generator with Apple-style Canvas rendering",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "pkg"
+  ],
+  "scripts": {
+    "build:wasm": "wasm-pack build --target web --out-dir pkg --release",
+    "build:ts": "tsc",
+    "build": "npm run build:wasm && npm run build:ts",
+    "dev": "npm run build:wasm -- --dev && npm run build:ts",
+    "serve": "npx serve . -p 3000"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "keywords": ["exif", "wasm", "canvas", "card", "photography"],
+  "license": "MIT"
+}
